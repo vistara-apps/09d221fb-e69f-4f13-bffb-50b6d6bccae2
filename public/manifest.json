@@ -1,0 +1,14 @@
+{
+  "name": "$PTCH: The Glitch Fixer",
+  "description": "$PTCH: The Glitch Fixer is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://09d221fb-e69f-4f13-bffb-50b6d6bccae2.vercel.app",
+  "properties": {
+    "app": {
+      "name": "$PTCH: The Glitch Fixer",
+      "description": "$PTCH: The Glitch Fixer is a Base Mini App built with Zara.",
+      "url": "https://09d221fb-e69f-4f13-bffb-50b6d6bccae2.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

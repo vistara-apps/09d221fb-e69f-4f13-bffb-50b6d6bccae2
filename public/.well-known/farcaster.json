@@ -7,11 +7,11 @@
   "frame": {
     "version": "1",
     "name": "$PTCH: The Glitch Fixer",
-    "homeUrl": "https://ptch.app",
+    "homeUrl": "https://app-d6bccae2-4rvd.vercel.app",
     "iconUrl": "https://ptch.app/icon-256x256.png",
     "splashImageUrl": "https://ptch.app/splash-200x200.png",
     "splashBackgroundColor": "#0052ff",
-    "webhookUrl": "https://ptch.app/api/webhook",
+    "webhookUrl": "https://app-d6bccae2-4rvd.vercel.app/api/webhook",
     "subtitle": "System crash avoided",
     "description": "A meme coin Mini App on Base offering retro-themed, Farcaster-native experience for buying $PTCH with gas-sponsored transactions.",
     "screenshotUrls": [
@@ -20,7 +20,12 @@
       "https://ptch.app/screenshot3.png"
     ],
     "primaryCategory": "social",
-    "tags": ["meme", "defi", "social", "base"],
+    "tags": [
+      "meme",
+      "defi",
+      "social",
+      "base"
+    ],
     "heroImageUrl": "https://ptch.app/hero.png",
     "tagline": "Patch applied successfully (we think)",
     "ogTitle": "$PTCH: The Glitch Fixer",
